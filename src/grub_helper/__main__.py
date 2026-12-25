@@ -13,7 +13,7 @@ def main() -> int:
     from grub_helper.ui.styles import apply_app_theme
 
     app = QApplication(sys.argv)
-    app.setApplicationName("Grub Helper")
+    app.setApplicationName("Grub Helper Reimagined")
     app.setOrganizationName("GrubHelper")
 
     settings = AppSettings.load()

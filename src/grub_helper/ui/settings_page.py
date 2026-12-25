@@ -193,7 +193,7 @@ class SettingsPage(QWidget):
         desktop_file.write_text(
             "[Desktop Entry]\n"
             "Type=Application\n"
-            "Name=Grub Helper\n"
+            "Name=Grub Helper Reimagined\n"
             "Comment=Universal GRUB2 configuration, theme, and boot entry manager\n"
             f"Exec={exe}\n"
             "Icon=preferences-system\n"

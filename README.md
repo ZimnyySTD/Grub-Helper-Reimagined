@@ -1,4 +1,4 @@
-# Grub Helper
+# Grub Helper Reimagined
 
 Universal Linux **GRUB2** configuration, theme, and boot entry manager built with Python & PySide6.
 
@@ -17,8 +17,8 @@ Universal Linux **GRUB2** configuration, theme, and boot entry manager built wit
 ## Installation (Universal Linux)
 
 ```bash
-git clone https://github.com/<your-username>/Grub-Helper.git
-cd Grub-Helper
+git clone https://github.com/<your-username>/Grub-Helper-Reimagined.git
+cd Grub-Helper-Reimagined
 ./install.sh
 ```
 

@@ -89,7 +89,7 @@ class MainWindow(QMainWindow):
     def __init__(self, settings: AppSettings) -> None:
         super().__init__()
         self.settings = settings
-        self.setWindowTitle("Grub Helper — Universal GRUB2 Manager")
+        self.setWindowTitle("Grub Helper Reimagined — Universal GRUB2 Manager")
         self.resize(1180, 760)
 
         self.sys_info: SystemInfo = detect_system_info(settings)
@@ -119,8 +119,8 @@ class MainWindow(QMainWindow):
         sb_layout.setContentsMargins(14, 18, 14, 18)
         sb_layout.setSpacing(6)
 
-        brand = QLabel("Grub Helper")
-        brand.setStyleSheet("font-size: 18px; font-weight: 700; padding: 4px 6px;")
+        brand = QLabel("Grub Helper\nReimagined")
+        brand.setStyleSheet("font-size: 17px; font-weight: 700; padding: 4px 6px;")
         sb_layout.addWidget(brand)
 
         self.dry_badge = QLabel("DRY-RUN MODE")

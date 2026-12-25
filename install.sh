@@ -114,7 +114,7 @@ if [[ "$SKIP_DEPS" -eq 0 ]]; then
   install_system_deps
 fi
 
-echo "==> Installing Grub Helper ($MODE mode) to $APP_DIR..."
+echo "==> Installing Grub Helper Reimagined ($MODE mode) to $APP_DIR..."
 mkdir -p "$APP_DIR" "$BIN_DIR" "$APPS_DIR" "$ICON_DIR"
 
 # Copy source files into APP_DIR (excluding .venv, .git, caches)
@@ -153,7 +153,7 @@ if command -v gtk-update-icon-cache >/dev/null 2>&1; then
 fi
 
 echo ""
-echo "Grub Helper installed successfully!"
+echo "Grub Helper Reimagined installed successfully!"
 echo "  Executable: $BIN_DIR/grub-helper"
 echo "  Desktop file: $APPS_DIR/grub-helper.desktop"
 if [[ "$MODE" == "user" && ":$PATH:" != *":$BIN_DIR:"* ]]; then

@@ -34,8 +34,8 @@ else
   ICON_PATH="${XDG_DATA_HOME:-$HOME/.local/share}/icons/hicolor/scalable/apps/grub-helper.svg"
 fi
 
-echo "==> Removing Grub Helper ($MODE mode)..."
+echo "==> Removing Grub Helper Reimagined ($MODE mode)..."
 rm -rf "$APP_DIR"
 rm -f "$BIN_PATH" "$DESKTOP_PATH" "$ICON_PATH"
 
-echo "Grub Helper uninstalled. (User settings in ~/.config/grub-helper and backups in ~/.local/share/grub-helper/backups were preserved.)"
+echo "Grub Helper Reimagined uninstalled. (User settings in ~/.config/grub-helper and backups in ~/.local/share/grub-helper/backups were preserved.)"
