@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Grub Helper
+GenericName=GRUB2 Bootloader Manager
+Comment=Configure GRUB2 options, themes, and boot entries across Linux distributions
+Exec=grub-helper
+Icon=grub-helper
+Terminal=false
+Categories=System;Settings;Qt;
+Keywords=grub;grub2;bootloader;boot;theme;kernel;
+StartupNotify=true
+StartupWMClass=grub-helper
